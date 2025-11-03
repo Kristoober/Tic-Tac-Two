@@ -1,0 +1,68 @@
+@page
+@model WebApp.Pages.ConfigMan
+
+<div class="text-center">
+    <h1 class="display-4">Configuration Management</h1>
+</div>
+
+<div class="form-group">
+    <form method="post">
+        <input type="submit" value="Create New Config" class="btn btn-primary"/>
+    </form>
+</div>
+
+<table class="table">
+    <thead>
+    <tr>
+        <th>
+            Configuration Name
+        </th>
+        <th>
+            Board With
+        </th>
+        <th>
+            Board Height
+        </th>
+        <th>
+            O Pieces
+        </th>
+        <th>
+            X Pieces
+        </th>
+        <th>
+            Win Condition
+        </th>
+        <th>
+            Move Piece/Grid After N Moves
+        </th>
+        <th></th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var item in Model.Configs) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Name)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.BoardSizeWidth)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.BoardSizeHeight)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.NoOfOPieces)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.NoOfXPieces)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.WinCondition)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.MovePieceAfterNMoves)
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>

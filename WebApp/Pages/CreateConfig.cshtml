@@ -1,0 +1,93 @@
+@page
+@model WebApp.Pages.CreateConfig
+
+<h4>New Configuration</h4>
+<hr />
+<div class="row">
+    <div class="col-md-12">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            
+            <div class="form-group row">
+                <div class="col-md-4">
+                    <label asp-for="@Model.NewConfig.Name" class="control-label">Configuration Name</label>
+                    <input asp-for="@Model.NewConfig.Name" class="form-control"/>
+                    <span asp-validation-for="@Model.NewConfig.Name" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <small class="form-text text-muted">Enter a unique configuration name or an existing one to overwrite it.</small>
+                </div>
+            </div>
+
+            <div class="form-group row">
+                <div class="col-md-4">
+                    <label asp-for="@Model.NewConfig.BoardSizeWidth" class="control-label">Board Width</label>
+                    <input asp-for="@Model.NewConfig.BoardSizeWidth" class="form-control"/>
+                    <span asp-validation-for="@Model.NewConfig.BoardSizeWidth" class="text-danger"></span>
+                </div>
+                <div class="col-md-4">
+                    <small class="form-text text-muted">[max = 50, min = 3].</small>
+                </div>
+            </div>
+
+            <div class="form-group row">
+                <div class="col-md-4">
+                    <label asp-for="@Model.NewConfig.BoardSizeHeight" class="control-label">Board Height</label>
+                    <input asp-for="@Model.NewConfig.BoardSizeHeight" class="form-control"/>
+                    <span asp-validation-for="@Model.NewConfig.BoardSizeHeight" class="text-danger"></span>
+                </div>
+                <div class="col-md-4">
+                    <small class="form-text text-muted">[max = 50, min = 3].</small>
+                </div>
+            </div>
+
+            <div class="form-group row">
+                <div class="col-md-4">
+                    <label asp-for="@Model.NewConfig.WinCondition" class="control-label">Win Condition</label>
+                    <input asp-for="@Model.NewConfig.WinCondition" class="form-control" />
+                    <span asp-validation-for="@Model.NewConfig.WinCondition" class="text-danger"></span>
+                </div>
+                <div class="col-md-4">
+                    <small class="form-text text-muted">[max = the smaller of the board dimensions, min = 3].</small>
+                </div>
+            </div>
+
+            <div class="form-group row">
+                <div class="col-md-4">
+                    <label asp-for="@Model.NewConfig.NoOfXPieces" class="control-label">X Pieces</label>
+                    <input asp-for="@Model.NewConfig.NoOfXPieces" class="form-control"/>
+                    <span asp-validation-for="@Model.NewConfig.NoOfXPieces" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <small class="form-text text-muted">[max = half of board size, min = Win Condition].</small>
+                </div>
+            </div>
+
+            <div class="form-group row">
+                <div class="col-md-4">
+                    <label asp-for="@Model.NewConfig.NoOfOPieces" class="control-label">O Pieces</label>
+                    <input asp-for="@Model.NewConfig.NoOfOPieces" class="form-control" />
+                    <span asp-validation-for="@Model.NewConfig.NoOfOPieces" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <small class="form-text text-muted">[max = half of board size, min = Win Condition].</small>
+                </div>
+            </div>
+
+            <div class="form-group row">
+                <div class="col-md-4">
+                    <label asp-for="@Model.NewConfig.MovePieceAfterNMoves" class="control-label">Move Piece/Grid After N Moves</label>
+                    <input asp-for="@Model.NewConfig.MovePieceAfterNMoves" class="form-control" />
+                    <span asp-validation-for="@Model.NewConfig.MovePieceAfterNMoves" class="text-danger"></span>
+                </div>
+                <div class="col-md-6">
+                    <small class="form-text text-muted">[max = the size of board, min = 1] (0 to disable).</small>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>

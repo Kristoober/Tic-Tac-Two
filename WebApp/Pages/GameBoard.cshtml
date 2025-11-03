@@ -1,0 +1,139 @@
+@page
+@using Domain
+@using Microsoft.AspNetCore.Mvc.TagHelpers
+@model WebApp.Pages.GameBoard
+
+<div class="text-center">
+    <h1 class="display-4">TIC-TAC-TWO</h1>
+</div>
+
+<link href="./css/gameBoard.css" rel="stylesheet"/>
+
+<div class="text-center">
+    <h1>Game Board</h1>
+
+    @if (Model.CurrentPLayer == EGamePiece.X)
+    {
+        <h4>You are: X</h4>
+    }
+
+    @if (Model.CurrentPLayer == EGamePiece.O)
+    {
+        <h4>You are: O</h4>
+    }
+    
+    @if (Model.CurrentState.NextMoveBy == EGamePiece.X)
+    {
+        <h4>X's turn</h4>
+    }
+    
+    @if (Model.CurrentState.NextMoveBy == EGamePiece.O)
+    {
+        <h4>O's turn</h4>
+    }
+
+    @if (Model.GameStatus == EGameStatus.Xwon)
+    {
+        <div class="alert alert-success">
+            <h2>X Won</h2>
+        </div>
+    }
+
+    @if (Model.GameStatus == EGameStatus.Owon)
+    {
+        <div class="alert alert-success">
+            <h2>O Won</h2>
+        </div>
+    }
+
+    @if (Model.GameStatus == EGameStatus.Draw)
+    {
+        <div class="alert alert-success">
+            <h2>It's a draw continue playing</h2>
+        </div>
+    }
+
+    <form method="post" asp-page-handler="Move">
+        <input type="hidden" asp-for="IsLoadedGame"/>
+        <input type="hidden" asp-for="ConfigName"/>
+        <input type="hidden" asp-for="XPassword"/>
+        <input type="hidden" asp-for="OPassword"/>
+        <input type="hidden" asp-for="CurrentPLayer"/>
+        <input type="hidden" asp-for="GameInstance"/>
+        <input type="hidden" asp-for="CurrentConfig"/>
+        <input type="hidden" asp-for="GameName"/>
+        <input type="hidden" asp-for="GameMode"/>
+
+        <table class="board-table">
+            @for (int j = 0; j < Model.GameInstance.DimX; j++)
+            {
+                <tr>
+                    @for (int i = 0; i < Model.GameInstance.DimY; i++)
+                    {
+                        <td>
+                            @switch (Model.CurrentState.GameBoard[i][j])
+                            {
+                                case EGamePiece.X:
+                                    if (Model.CurrentState.GameGrid[i][j] == EGameGrid.Grid)
+                                    {
+                                        <button type="submit" name="GameButton" value="@i,@j" class="board-button-grid">
+                                            <b>X</b></button>
+                                    }
+                                    else
+                                    {
+                                        <button type="submit" name="GameButton" value="@i,@j"
+                                                class="board-button-normal"><b>X</b></button>
+                                    }
+
+                                    break;
+                                case EGamePiece.O:
+                                    if (Model.CurrentState.GameGrid[i][j] == EGameGrid.Grid)
+                                    {
+                                        <button type="submit" name="GameButton" value="@i,@j" class="board-button-grid">
+                                            <b>O</b></button>
+                                    }
+                                    else
+                                    {
+                                        <button type="submit" name="GameButton" value="@i,@j"
+                                                class="board-button-normal"><b>O</b></button>
+                                    }
+
+                                    break;
+                                case EGamePiece.Empty:
+                                    if (Model.CurrentState.GameGrid[i][j] == EGameGrid.Grid)
+                                    {
+                                        <button type="submit" name="GameButton" value="@i,@j" class="board-button-grid">
+                                            <b></b></button>
+                                    }
+                                    else
+                                    {
+                                        <button type="submit" name="GameButton" value="@i,@j"
+                                                class="board-button-normal"><b></b></button>
+                                    }
+
+                                    break;
+                            }
+                        </td>
+                    }
+                </tr>
+            }
+        </table>
+
+        @if (Model.CanYouMoveGridNPieces && Model.GameMode != EGameMode.Pcvpc )
+        {
+            <div class="form-check d-flex justify-content-center align-items-center">
+                <input type="checkbox" class="form-check-input" asp-for="IsMovingGrid" id="IsMovingGrid">
+                <label class="form-check-label" for="IsMovingGrid">Move Grid</label>
+            </div>
+        }
+    </form>
+    
+    @if (Model.GameMode == EGameMode.Pcvpc)
+    {
+        <form method="post" asp-page-handler="NewAiMove">
+            <input type="hidden" asp-for="ConfigName"/>
+            <input type="hidden" asp-for="GameName"/>
+            <button type="submit" class="btn btn-primary">Generate next AI move</button>
+        </form>
+    }
+</div>

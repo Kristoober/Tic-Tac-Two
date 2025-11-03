@@ -1,0 +1,64 @@
+@page
+@model WebApp.Pages_Configurations.CreateModel
+
+@{ 
+    ViewData["Title"] = "Create";
+}
+        
+<h1>Create</h1>
+        
+<h4>ConfigEntity</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="ConfigEntity.ConfigName" class="control-label"></label>
+                <input asp-for="ConfigEntity.ConfigName" class="form-control" />
+                <span asp-validation-for="ConfigEntity.ConfigName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ConfigEntity.BoardSizeWidth" class="control-label"></label>
+                <input asp-for="ConfigEntity.BoardSizeWidth" class="form-control" />
+                <span asp-validation-for="ConfigEntity.BoardSizeWidth" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ConfigEntity.BoardSizeHeight" class="control-label"></label>
+                <input asp-for="ConfigEntity.BoardSizeHeight" class="form-control" />
+                <span asp-validation-for="ConfigEntity.BoardSizeHeight" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ConfigEntity.NoOfOPieces" class="control-label"></label>
+                <input asp-for="ConfigEntity.NoOfOPieces" class="form-control" />
+                <span asp-validation-for="ConfigEntity.NoOfOPieces" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ConfigEntity.NoOfXPieces" class="control-label"></label>
+                <input asp-for="ConfigEntity.NoOfXPieces" class="form-control" />
+                <span asp-validation-for="ConfigEntity.NoOfXPieces" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ConfigEntity.WinCondition" class="control-label"></label>
+                <input asp-for="ConfigEntity.WinCondition" class="form-control" />
+                <span asp-validation-for="ConfigEntity.WinCondition" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="ConfigEntity.MovePieceAfterNMoves" class="control-label"></label>
+                <input asp-for="ConfigEntity.MovePieceAfterNMoves" class="form-control" />
+                <span asp-validation-for="ConfigEntity.MovePieceAfterNMoves" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-page="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

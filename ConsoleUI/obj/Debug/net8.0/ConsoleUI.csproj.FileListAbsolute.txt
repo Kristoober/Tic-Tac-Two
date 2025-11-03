@@ -1,0 +1,17 @@
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\bin\Debug\net8.0\ConsoleUI.deps.json
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\bin\Debug\net8.0\ConsoleUI.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\bin\Debug\net8.0\ConsoleUI.pdb
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\bin\Debug\net8.0\GameBrain.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\bin\Debug\net8.0\GameBrain.pdb
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\obj\Debug\net8.0\ConsoleUI.csproj.AssemblyReference.cache
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\obj\Debug\net8.0\ConsoleUI.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\obj\Debug\net8.0\ConsoleUI.AssemblyInfoInputs.cache
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\obj\Debug\net8.0\ConsoleUI.AssemblyInfo.cs
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\obj\Debug\net8.0\ConsoleUI.csproj.CoreCompileInputs.cache
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\obj\Debug\net8.0\ConsoleUI.csproj.Up2Date
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\obj\Debug\net8.0\ConsoleUI.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\obj\Debug\net8.0\refint\ConsoleUI.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\obj\Debug\net8.0\ConsoleUI.pdb
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\obj\Debug\net8.0\ref\ConsoleUI.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\bin\Debug\net8.0\Domain.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\ConsoleUI\bin\Debug\net8.0\Domain.pdb

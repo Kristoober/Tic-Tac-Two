@@ -1,0 +1,15 @@
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\bin\Debug\net8.0\GameBrain.deps.json
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\bin\Debug\net8.0\GameBrain.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\bin\Debug\net8.0\GameBrain.pdb
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\obj\Debug\net8.0\GameBrain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\obj\Debug\net8.0\GameBrain.AssemblyInfoInputs.cache
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\obj\Debug\net8.0\GameBrain.AssemblyInfo.cs
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\obj\Debug\net8.0\GameBrain.csproj.CoreCompileInputs.cache
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\obj\Debug\net8.0\GameBrain.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\obj\Debug\net8.0\refint\GameBrain.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\obj\Debug\net8.0\GameBrain.pdb
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\obj\Debug\net8.0\ref\GameBrain.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\bin\Debug\net8.0\Domain.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\bin\Debug\net8.0\Domain.pdb
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\obj\Debug\net8.0\GameBrain.csproj.AssemblyReference.cache
+C:\Dev\icd0008-24f\Tic-Tac-Two\GameBrain\obj\Debug\net8.0\GameBrain.csproj.Up2Date

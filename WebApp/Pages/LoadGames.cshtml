@@ -1,0 +1,30 @@
+@page
+@model WebApp.Pages.LoadGames
+
+@{
+    ViewData["Title"] = "Menu";
+}
+
+<div class="text-center">
+    <h3>Choose Saved game</h3>
+
+    <table class="table">
+        <tbody>
+        @foreach (var item in Model.SaveGames)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item)
+                </td>
+                <td>
+                    <form method="post" asp-page-handler="Select" style="display: inline;">
+                        @Html.AntiForgeryToken()
+                        <input type="hidden" name="SelectedGameName" value="@item"/>
+                        <button type="submit" class="btn btn-primary">Select</button>
+                    </form>
+                </td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</div>

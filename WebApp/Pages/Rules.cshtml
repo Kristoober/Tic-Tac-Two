@@ -1,0 +1,34 @@
+@page
+@model WebApp.Rules
+
+<h1>RULES</h1>
+
+<p>The game is a nuanced version of tic-tac-toe where you have a larger playing board and a movable grid</p>
+
+<p>
+    To win the game you have to get enough of your pieces in a row to span the grid in any direction (horizontally, vertically, diagonally)
+</p>
+
+<p>
+    In the game you can place your pieces just like in tic-tac-toe, but unlike tic-tac-toe you have a set amount of 
+    pieces you can use, and you have the ability to move exiting pieces and the grid that you have to complete your
+    pattern in.
+</p>
+
+<h4>
+    Moving Pieces in game(controls):
+</h4>
+
+<p>
+    To place a piece simply click on an empty field on the board
+</p>
+<p>
+    To move the grid you have to pass enough turns for it to become available. You can tell that moving the grid is available when a checkbox
+    with the title "Move Grid" appears below the game board. After checking the box you can move the grid by clicking on the spaces on the board.
+    The space you clicked will become the upper left most part of the moved grid.
+</p>
+<p>
+    To move an existing piece you also have to pass enough turns for it to become available. Moving an existing piece unlocks alongside moving the grid.
+    To move an existing piece first click on one of your pieces of choice and then onto an empty space. This will take the piece first clicked on and will
+    move it ti a new location
+</p>

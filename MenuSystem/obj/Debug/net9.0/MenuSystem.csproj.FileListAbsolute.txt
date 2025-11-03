@@ -1,0 +1,11 @@
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\bin\Debug\net9.0\MenuSystem.deps.json
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\bin\Debug\net9.0\MenuSystem.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\bin\Debug\net9.0\MenuSystem.pdb
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\obj\Debug\net9.0\MenuSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\obj\Debug\net9.0\MenuSystem.AssemblyInfoInputs.cache
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\obj\Debug\net9.0\MenuSystem.AssemblyInfo.cs
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\obj\Debug\net9.0\MenuSystem.csproj.CoreCompileInputs.cache
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\obj\Debug\net9.0\MenuSystem.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\obj\Debug\net9.0\refint\MenuSystem.dll
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\obj\Debug\net9.0\MenuSystem.pdb
+C:\Dev\icd0008-24f\Tic-Tac-Two\MenuSystem\obj\Debug\net9.0\ref\MenuSystem.dll
